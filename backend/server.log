@@ -1,0 +1,4 @@
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Database tables ready
+Server running on http://localhost:8080
